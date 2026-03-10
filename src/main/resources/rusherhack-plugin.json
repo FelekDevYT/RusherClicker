@@ -1,0 +1,13 @@
+{
+  "Plugin-Class": "me.felek.rusherclicker.RusherClicker",
+  "Name": "${project.plugin_name}",
+  "Version": "${project.plugin_version}",
+  "Description": "RusherClicker: AutoClicker for RusherHack :)",
+  "URL": "https://github.com/RusherDevelopment/example-plugin",
+  "Authors": [
+    "FelekDev"
+  ],
+  "Minecraft-Versions": [
+    "${project.minecraft_version}"
+  ]
+}
